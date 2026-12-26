@@ -334,6 +334,11 @@ h3 {
 
 /* Category tabs above a case's carousels */
 .case-media { min-width: 0; display: grid; gap: 16px; align-content: start; }
+.group + .group { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--line, rgba(0,0,0,.12)); }
+.group-head { display: grid; gap: 4px; }
+.group-title { margin: 0; font: inherit; font-size: clamp(20px, 2.4vw, 26px); font-weight: 500; letter-spacing: -.01em; }
+.group-note { margin: 0; opacity: .65; font-size: 14px; }
+.group-controls { justify-content: flex-end; }
 .tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
 .tabs::-webkit-scrollbar { display: none; }
 .tabs button {
@@ -526,16 +531,94 @@ footer {
       <article class="case case--hero" id="case-jbs">
         <div class="case-hero" style="--photo: url('images/kupalniki/kupalniki_18.jpg'); --pos: 50% 18%">
         <div class="case-text">
-          <p class="tags">Спортивный бренд · соцсети и маркетплейс</p>
+          <p class="tags">Спортивный бренд · Lamoda, маркетплейсы и соцсети</p>
           <h3>Just Bein Sport</h3>
           <dl class="brief">
             <div><dt>Задача</dt><dd>Единый стиль бренда: сначала карточки на маркетплейсе, затем соцсети.</dd></div>
             <div><dt>Что сделала</dt><dd>Анализ конкурентов, AI-модель, тест вариантов главного фото. Фотоворонка с реалистичным визуалом: видны детали, ткань и посадка.</dd></div>
-            <div><dt>Результат</dt><dd>Карточки выделяются в выдаче, те же фото работают в соцсетях.</dd></div>
+            <div><dt>Результат</dt><dd>Студийные серии для Lamoda по стандартам площадки и лайфстайл-визуал для карточек и соцсетей в одном стиле бренда.</dd></div>
           </dl>
         </div>
         </div>
-        <div class="case-media">
+        <div class="case-media group" data-group>
+          <div class="group-head"><h4 class="group-title">Lamoda · студийная съёмка</h4><p class="group-note">Каталожные серии: все ракурсы, детали и посадка</p></div>
+          <div class="tabs" role="tablist" aria-label="Категории"><button type="button" role="tab" aria-selected="true" aria-controls="jbs-mayki">Майка <span>11</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-top-lamoda">Топ <span>5</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-bra-lamoda">Бра-топ <span>7</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-shorty-lamoda">Шорты <span>10</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-palazzo-lamoda">Палаццо <span>5</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-leggings-lamoda">Леггинсы со штрипками <span>10</span></button></div>
+        <div class="carousel" id="jbs-mayki" role="tabpanel">
+          <div class="track" tabindex="0" aria-label="Майка">
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_01.jpg" alt="Майка, фото 1" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_02.jpg" alt="Майка, фото 2" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_03.jpg" alt="Майка, фото 3" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_04.jpg" alt="Майка, фото 4" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_05.jpg" alt="Майка, фото 5" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_07.jpg" alt="Майка, фото 7" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_08.jpg" alt="Майка, фото 8" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_10.jpg" alt="Майка, фото 10" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_12.jpg" alt="Майка, фото 12" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_13.jpg" alt="Майка, фото 13" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7500"><img src="images/mayki/mayki_14.jpg" alt="Майка, фото 14" loading="lazy" decoding="async"></div></figure>
+          </div>
+        </div>
+        <div class="carousel" id="jbs-top-lamoda" role="tabpanel" hidden>
+          <div class="track" tabindex="0" aria-label="Топ">
+          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_01.jpg" alt="Топ Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_02.jpg" alt="Топ Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_03.jpg" alt="Топ Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_04.jpg" alt="Топ Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_05.jpg" alt="Топ Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
+          </div>
+        </div>
+        <div class="carousel" id="jbs-bra-lamoda" role="tabpanel" hidden>
+          <div class="track" tabindex="0" aria-label="Бра-топ">
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_01.jpg" alt="Бра-топ Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_02.jpg" alt="Бра-топ Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_03.jpg" alt="Бра-топ Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_04.jpg" alt="Бра-топ Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_05.jpg" alt="Бра-топ Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_06.jpg" alt="Бра-топ Lamoda, фото 6" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_07.jpg" alt="Бра-топ Lamoda, фото 7" loading="lazy" decoding="async"></div></figure>
+          </div>
+        </div>
+        <div class="carousel" id="jbs-shorty-lamoda" role="tabpanel" hidden>
+          <div class="track" tabindex="0" aria-label="Шорты">
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_16.jpg" alt="Шорты Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_19.jpg" alt="Шорты Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_18.jpg" alt="Шорты Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_20.jpg" alt="Шорты Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_21.jpg" alt="Шорты Lamoda, фото 7" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_22.jpg" alt="Шорты Lamoda, фото 8" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_25.jpg" alt="Шорты Lamoda, фото 9" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_23.jpg" alt="Шорты Lamoda, фото 10" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_26.jpg" alt="Шорты Lamoda, фото 11" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_29.jpg" alt="Шорты Lamoda, фото 13" loading="lazy" decoding="async"></div></figure>
+          </div>
+        </div>
+        <div class="carousel" id="jbs-palazzo-lamoda" role="tabpanel" hidden>
+          <div class="track" tabindex="0" aria-label="Палаццо">
+          <figure class="frame"><div class="img" style="--r: 0.7500"><img src="images/palazzo-lamoda/palazzo-lamoda_01.jpg" alt="Палаццо Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 1.3333"><img src="images/palazzo-lamoda/palazzo-lamoda_02.jpg" alt="Палаццо Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7500"><img src="images/palazzo-lamoda/palazzo-lamoda_03.jpg" alt="Палаццо Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 1.3333"><img src="images/palazzo-lamoda/palazzo-lamoda_04.jpg" alt="Палаццо Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 1.2500"><img src="images/palazzo-lamoda/palazzo-lamoda_05.jpg" alt="Палаццо Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
+          </div>
+        </div>
+        <div class="carousel" id="jbs-leggings-lamoda" role="tabpanel" hidden>
+          <div class="track" tabindex="0" aria-label="Леггинсы со штрипками">
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_01.jpg" alt="Леггинсы со штрипками Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_02.jpg" alt="Леггинсы со штрипками Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_03.jpg" alt="Леггинсы со штрипками Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_04.jpg" alt="Леггинсы со штрипками Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_05.jpg" alt="Леггинсы со штрипками Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_06.jpg" alt="Леггинсы со штрипками Lamoda, фото 6" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_07.jpg" alt="Леггинсы со штрипками Lamoda, фото 7" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_08.jpg" alt="Леггинсы со штрипками Lamoda, фото 8" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_09.jpg" alt="Леггинсы со штрипками Lamoda, фото 9" loading="lazy" decoding="async"></div></figure>
+          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_10.jpg" alt="Леггинсы со штрипками Lamoda, фото 10" loading="lazy" decoding="async"></div></figure>
+          </div>
+        </div>
+          <div class="controls group-controls"><button type="button" class="prev" aria-label="Назад">←</button><button type="button" class="next" aria-label="Вперёд">→</button></div>
+        </div>
+        <div class="case-media group" data-group>
+          <div class="group-head"><h4 class="group-title">Лайфстайл и карточки</h4><p class="group-note">Атмосферные кадры для маркетплейсов и соцсетей</p></div>
           <div class="tabs" role="tablist" aria-label="Категории"><button type="button" role="tab" aria-selected="true" aria-controls="jbs-kupalniki">Купальники <span>41</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-topy">Топы <span>23</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-shorty">Шорты и велосипедки <span>14</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-bodi">Боди и комбинезоны <span>7</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-bryuki">Леггинсы клёш <span>17</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-leggings">Леггинсы со штрипками <span>6</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-dzhoggery">Джоггеры <span>10</span></button></div>
         <div class="carousel" id="jbs-kupalniki" role="tabpanel">
           <div class="track" tabindex="0" aria-label="Купальники">
@@ -683,108 +766,13 @@ footer {
           <figure class="frame"><div class="img" style="--r: 0.5629"><img src="images/dzhoggery/dzhoggery_14.jpg" alt="Джоггеры, фото 14" loading="lazy" decoding="async"></div></figure>
           </div>
         </div>
-        </div>
-        <div class="case-foot controls">
-          <a class="next-case" href="#case-lamoda">Следующий кейс <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <button type="button" class="prev" aria-label="Назад">←</button>
-          <button type="button" class="next" aria-label="Вперёд">→</button>
-        </div>
-      </article>
-
-      <!-- Кейс: JBS × Lamoda -->
-      <article class="case case--hero" id="case-lamoda">
-        <div class="case-hero" style="--photo: url('images/top-lamoda/top-lamoda_01.jpg'); --pos: 50% 20%">
-        <div class="case-text">
-          <p class="tags">Студийная съёмка · каталог Lamoda</p>
-          <h3>JBS × Lamoda</h3>
-          <dl class="brief">
-            <div><dt>Задача</dt><dd>Студийные карточки для Lamoda по стандартам площадки: светлый фон, единый свет, одна модель на серию.</dd></div>
-            <div><dt>Что сделала</dt><dd>AI-модель и полный набор ракурсов: спереди, три четверти, сбоку, сзади, крупные планы деталей, ткани и посадки.</dd></div>
-            <div><dt>Результат</dt><dd>Готовые каталожные серии без живой съёмки — ровно, чисто и в одном стиле.</dd></div>
-          </dl>
-        </div>
-        </div>
-        <div class="case-media">
-          <div class="tabs" role="tablist" aria-label="Категории"><button type="button" role="tab" aria-selected="true" aria-controls="jbs-mayki">Майка <span>11</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-top-lamoda">Топ <span>5</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-bra-lamoda">Бра-топ <span>7</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-shorty-lamoda">Шорты <span>10</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-palazzo-lamoda">Палаццо <span>5</span></button><button type="button" role="tab" aria-selected="false" aria-controls="jbs-leggings-lamoda">Леггинсы со штрипками <span>10</span></button></div>
-        <div class="carousel" id="jbs-mayki" role="tabpanel">
-          <div class="track" tabindex="0" aria-label="Майка">
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_01.jpg" alt="Майка, фото 1" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_02.jpg" alt="Майка, фото 2" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_03.jpg" alt="Майка, фото 3" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_04.jpg" alt="Майка, фото 4" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_05.jpg" alt="Майка, фото 5" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_07.jpg" alt="Майка, фото 7" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_08.jpg" alt="Майка, фото 8" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_10.jpg" alt="Майка, фото 10" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_12.jpg" alt="Майка, фото 12" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/mayki/mayki_13.jpg" alt="Майка, фото 13" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7500"><img src="images/mayki/mayki_14.jpg" alt="Майка, фото 14" loading="lazy" decoding="async"></div></figure>
-          </div>
-        </div>
-        <div class="carousel" id="jbs-top-lamoda" role="tabpanel" hidden>
-          <div class="track" tabindex="0" aria-label="Топ">
-          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_01.jpg" alt="Топ Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_02.jpg" alt="Топ Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_03.jpg" alt="Топ Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_04.jpg" alt="Топ Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.6926"><img src="images/top-lamoda/top-lamoda_05.jpg" alt="Топ Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
-          </div>
-        </div>
-        <div class="carousel" id="jbs-bra-lamoda" role="tabpanel" hidden>
-          <div class="track" tabindex="0" aria-label="Бра-топ">
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_01.jpg" alt="Бра-топ Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_02.jpg" alt="Бра-топ Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_03.jpg" alt="Бра-топ Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_04.jpg" alt="Бра-топ Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_05.jpg" alt="Бра-топ Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_06.jpg" alt="Бра-топ Lamoda, фото 6" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/bra-lamoda/bra-lamoda_07.jpg" alt="Бра-топ Lamoda, фото 7" loading="lazy" decoding="async"></div></figure>
-          </div>
-        </div>
-        <div class="carousel" id="jbs-shorty-lamoda" role="tabpanel" hidden>
-          <div class="track" tabindex="0" aria-label="Шорты">
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_16.jpg" alt="Шорты Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_19.jpg" alt="Шорты Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_18.jpg" alt="Шорты Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_20.jpg" alt="Шорты Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_21.jpg" alt="Шорты Lamoda, фото 7" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_22.jpg" alt="Шорты Lamoda, фото 8" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_25.jpg" alt="Шорты Lamoda, фото 9" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_23.jpg" alt="Шорты Lamoda, фото 10" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_26.jpg" alt="Шорты Lamoda, фото 11" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/shorty/shorty_29.jpg" alt="Шорты Lamoda, фото 13" loading="lazy" decoding="async"></div></figure>
-          </div>
-        </div>
-        <div class="carousel" id="jbs-palazzo-lamoda" role="tabpanel" hidden>
-          <div class="track" tabindex="0" aria-label="Палаццо">
-          <figure class="frame"><div class="img" style="--r: 0.7500"><img src="images/palazzo-lamoda/palazzo-lamoda_01.jpg" alt="Палаццо Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 1.3333"><img src="images/palazzo-lamoda/palazzo-lamoda_02.jpg" alt="Палаццо Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7500"><img src="images/palazzo-lamoda/palazzo-lamoda_03.jpg" alt="Палаццо Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 1.3333"><img src="images/palazzo-lamoda/palazzo-lamoda_04.jpg" alt="Палаццо Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 1.2500"><img src="images/palazzo-lamoda/palazzo-lamoda_05.jpg" alt="Палаццо Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
-          </div>
-        </div>
-        <div class="carousel" id="jbs-leggings-lamoda" role="tabpanel" hidden>
-          <div class="track" tabindex="0" aria-label="Леггинсы со штрипками">
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_01.jpg" alt="Леггинсы со штрипками Lamoda, фото 1" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_02.jpg" alt="Леггинсы со штрипками Lamoda, фото 2" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_03.jpg" alt="Леггинсы со штрипками Lamoda, фото 3" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_04.jpg" alt="Леггинсы со штрипками Lamoda, фото 4" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_05.jpg" alt="Леггинсы со штрипками Lamoda, фото 5" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_06.jpg" alt="Леггинсы со штрипками Lamoda, фото 6" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_07.jpg" alt="Леггинсы со штрипками Lamoda, фото 7" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_08.jpg" alt="Леггинсы со штрипками Lamoda, фото 8" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_09.jpg" alt="Леггинсы со штрипками Lamoda, фото 9" loading="lazy" decoding="async"></div></figure>
-          <figure class="frame"><div class="img" style="--r: 0.7489"><img src="images/leggings-lamoda/leggings-lamoda_10.jpg" alt="Леггинсы со штрипками Lamoda, фото 10" loading="lazy" decoding="async"></div></figure>
-          </div>
-        </div>
+          <div class="controls group-controls"><button type="button" class="prev" aria-label="Назад">←</button><button type="button" class="next" aria-label="Вперёд">→</button></div>
         </div>
         <div class="case-foot controls">
           <a class="next-case" href="#case-cosmetics">Следующий кейс <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <button type="button" class="prev" aria-label="Назад">←</button>
-          <button type="button" class="next" aria-label="Вперёд">→</button>
         </div>
       </article>
+
 
       <!-- Кейс: CLOZ, натуральная косметика -->
       <article class="case case--hero" id="case-cosmetics">
@@ -1113,7 +1101,12 @@ footer {
 
 <script>
 /* One pair of arrows per case; it drives whichever carousel is showing */
+var scopes = [];
 document.querySelectorAll('.case').forEach(function (c) {
+  var g = c.querySelectorAll('[data-group]');
+  if (g.length) g.forEach(function (x) { scopes.push(x); }); else scopes.push(c);
+});
+scopes.forEach(function (c) {
   var prev = c.querySelector('.prev');
   var next = c.querySelector('.next');
   if (!prev) return;
